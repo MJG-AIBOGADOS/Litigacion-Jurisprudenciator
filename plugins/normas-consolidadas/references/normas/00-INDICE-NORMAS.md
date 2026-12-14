@@ -1,20 +1,22 @@
 ---
-titulo: Índice de normas consolidadas guardadas
-actualizado: 2026-11-13
-uso: lista de las leyes guardadas para consulta cuando Jurisprudenciator no esté disponible, con la fecha de la foto de cada consolidado.
+titulo: Índice de normas consolidadas y convenios guardados
+actualizado: 2026-12-14
+uso: lista de las normas y convenios guardados para consulta cuando Jurisprudenciator no esté disponible, con la fecha de la foto de cada consolidado y la vigencia de cada convenio.
 ---
 
-# Normas consolidadas guardadas
+# Normas y convenios guardados
 
-26 normas. Respaldo para cuando Jurisprudenciator no esté disponible o se hayan agotado los créditos. Cada archivo es el texto consolidado del BOE convertido a markdown, con un epígrafe `### Artículo N.` por artículo, de modo que se puede extraer un artículo concreto sin leer la ley entera. La Ley de Propiedad Horizontal numera sus artículos con palabras, así que allí los epígrafes son del tipo `### Artículo noveno.`
+26 normas y 2 convenios colectivos. Respaldo para cuando Jurisprudenciator no esté disponible o se hayan agotado los créditos. Cada archivo es texto oficial convertido a markdown, con un epígrafe `### Artículo N.` por artículo, de modo que se puede extraer un artículo concreto sin leer la norma entera. La Ley de Propiedad Horizontal numera sus artículos con palabras, así que allí los epígrafes son del tipo `### Artículo noveno.`
 
 ## Reglas de uso
 
 Primero Jurisprudenciator. Estos archivos son el segundo recurso.
 
-Cada archivo es una foto del consolidado en la fecha de la columna. Antes de citar un artículo en un escrito que se presenta, hay que comprobar en `https://www.boe.es/buscar/act.php?id=<boe_id>` que la fecha de última modificación que figura hoy en el BOE no es posterior a la de la foto. Si lo es, el archivo está caducado para ese artículo y hay que refrescarlo.
+**En las leyes**, cada archivo es una foto del consolidado en la fecha de su columna. Antes de citar un artículo en un escrito que se presenta, hay que comprobar en `https://www.boe.es/buscar/act.php?id=<boe_id>` que la fecha de última modificación que figura hoy en el BOE no es posterior a la de la foto. Si lo es, el archivo está caducado para ese artículo.
 
-Estos archivos son legislación, no jurisprudencia. Para sentencias sigue siendo necesario Jurisprudenciator o el buscador público del CENDOJ.
+**En los convenios**, lo que decide no es la fecha de la foto sino la fecha de los hechos del asunto. Hay que comprobarla contra la columna de vigencia antes de aplicar un texto, porque dos convenios del mismo sector se solapan en el archivo a propósito. Las cifras salariales se leen en el bloque de anexos de cada convenio, respetando sus columnas: cada fila es un nivel funcional y cada columna un concepto, y hay niveles que no tienen alguno de ellos.
+
+Estos archivos son legislación y convenios, no jurisprudencia. Para sentencias sigue siendo necesario Jurisprudenciator o el buscador público del CENDOJ.
 
 ## Normas
 
@@ -46,3 +48,10 @@ Estos archivos son legislación, no jurisprudencia. Para sentencias sigue siendo
 | `RD-1774-2004-reglamento-menores.md` | Real Decreto 1774/2004, de 30 de julio, por el que se aprueba el Reglamento de la Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilida | BOE-A-2004-15601 | 17 de julio de 2021 |
 | `RH-reglamento-hipotecario.md` | Decreto de 14 de febrero de 1947 por el que se aprueba el Reglamento Hipotecario | BOE-A-1947-3843 | 26 de noviembre de 2020 |
 | `TRLGDCU-consumidores-usuarios.md` | Real Decreto Legislativo 1/2007, de 16 de noviembre, por el que se aprueba el texto refundido de la Ley General para la Defensa de los Consumidores y  | BOE-A-2007-20555 | 04 de noviembre de 2026 |
+
+## Convenios colectivos
+
+| Archivo | Convenio | Código | Vigencia |
+| --- | --- | --- | --- |
+| `CONV-seguridad-2023-2026.md` | Convenio colectivo estatal de empresas de seguridad 2023-2026 | no consta en este archivo | del 1 de enero de 2023 al 31 de diciembre de 2025 en la práctica, porque desde el 1 de enero de 2026 lo sustituye el convenio 2026-2030 (su art. 5 decía hasta el 31 de diciembre de 2026) |
+| `CONV-seguridad-2026-2030.md` | Convenio colectivo estatal de empresas de seguridad 2026-2030 | 99004615011982 | del 1 de enero de 2026 al 31 de diciembre de 2030 |
