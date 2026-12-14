@@ -1,8 +1,8 @@
 {
   "name": "normas-consolidadas",
   "displayName": "Normas consolidadas MJG",
-  "version": "1.2.0",
-  "description": "Veintiséis textos consolidados del BOE en markdown, con un epígrafe por artículo, para consultar la legislación vigente cuando Jurisprudenciator no esté disponible o se hayan agotado los créditos. Constitución, Códigos Civil y Penal, leyes procesales de los cuatro órdenes, Poder Judicial, arrendamientos, propiedad horizontal, hipotecaria, Seguridad Social, tributaria y administrativa. El índice da la fecha de cada consolidado.",
+  "version": "1.3.0",
+  "description": "Veintiséis textos consolidados del BOE y dos convenios colectivos, en markdown y con un epígrafe por artículo, para consultar la norma vigente cuando Jurisprudenciator no esté disponible o se hayan agotado los créditos. Constitución, Códigos Civil y Penal, leyes procesales de los cuatro órdenes, Poder Judicial, arrendamientos, propiedad horizontal, hipotecaria, Seguridad Social, tributaria y administrativa, y el convenio estatal de empresas de seguridad.",
   "author": {
     "name": "MJG Abogados"
   },

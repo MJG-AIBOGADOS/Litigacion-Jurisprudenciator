@@ -21,6 +21,12 @@ Los archivos están en `references/normas/` de este plugin. `00-INDICE-NORMAS.md
 
 Cada ley tiene un epígrafe `### Artículo N.` por artículo. Para leer un artículo concreto no hay que abrir la ley entera: se busca su epígrafe y se extrae hasta el siguiente. Por ejemplo, el artículo 264 de la Ley de Enjuiciamiento Civil está en `LEC.md` bajo `### Artículo 264.` La Ley de Propiedad Horizontal numera con palabras, de modo que allí el epígrafe es del tipo `### Artículo noveno.`.
 
+## Convenios colectivos
+
+El plugin guarda también convenios colectivos, y ahí la regla cambia: lo que decide qué texto se aplica no es la fecha del archivo sino la fecha de los hechos del asunto. Hay dos convenios del mismo sector guardados a propósito, uno sustituido y otro vigente, así que antes de aplicar ninguno hay que mirar la vigencia en su cabecera y contrastarla con las fechas del caso. Un convenio entra en vigor en la fecha que él mismo fija, que puede ser muy anterior a su publicación en el BOE.
+
+Las cifras salariales están en el bloque de anexos de cada convenio, reproducido con sus columnas. Cada fila es un nivel funcional y cada columna un concepto, y hay niveles que no tienen alguno de ellos: hay que leer la columna, nunca contar números de izquierda a derecha ni citar una cifra de memoria.
+
 ## Reglas al citar
 
 Antes de que un artículo de estos archivos entre en un escrito que se presenta, hay que comprobar en `https://www.boe.es/buscar/act.php?id=<boe_id>` que la fecha de última modificación del BOE no es posterior a la del archivo. Si lo es, el archivo está caducado para ese artículo: hay que decírselo al abogado y no citarlo como vigente.
